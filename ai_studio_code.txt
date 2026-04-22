@@ -1,0 +1,25 @@
+<style>
+    body { 
+        font-family: 'IBM Plex Sans Arabic', sans-serif; 
+        background-color: #F8FAFC; 
+        margin: 0; 
+        direction: rtl; 
+    }
+    .header-fixed { 
+        position: sticky; 
+        top: 0; 
+        z-index: 50; 
+        background-color: #F8FAFC; 
+        border-bottom: 2px solid #e2e8f0;
+    }
+    .flat-card { 
+        background-color: #ffffff;
+        border: 2px solid #e2e8f0;
+        border-radius: 1.5rem; 
+    }
+    /* منع أي حركة أو انتقال نهائياً */
+    * {
+        transition: none !important;
+        animation: none !important;
+    }
+</style>
